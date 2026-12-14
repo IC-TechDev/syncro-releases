@@ -5,6 +5,9 @@ Syncro moves a user's programs, settings and files from an old Windows PC to a n
 This repository only hosts **installers for testing**. Download the newest build (the top one) from the
 [**Releases page**](https://github.com/IC-TechDev/syncro-releases/releases).
 
+> 📖 **New to Syncro? Read the [step-by-step user guide with pictures](docs/user-guide.md)**: installing,
+> connecting the PCs, every screen of the move, the report, saving to a file, and troubleshooting.
+
 ## Which installer do I need?
 
 If you're just testing a PC-to-PC migration, you only need **Syncro**.
@@ -65,5 +68,6 @@ Open an [issue](https://github.com/IC-TechDev/syncro-releases/issues) with:
 - the Windows version of both PCs
 - what you did, what you expected, and what happened
 - screenshots and the migration report, if you have them
+- Syncro's log from each PC: `C:\ProgramData\Syncro\Logs` (the file named with today's date)
 
 > These are pre-release builds intended for testing. Test on machines whose data is backed up.
