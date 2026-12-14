@@ -1,6 +1,6 @@
 # Move to your new PC with Syncro: user guide
 
-*Guide for Syncro version 1.26.10241, the same content as the help built into the app.*
+*Guide for Syncro version 1.26.12141, the same content as the help built into the app.*
 
 > [!TIP]
 > The pictures use example names: **OLD-LAPTOP**, **NEW-LAPTOP** and the user **anna.svensson**. You'll see your own PC names.
