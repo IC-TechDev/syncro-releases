@@ -2,8 +2,8 @@
 
 Syncro moves a user's programs, settings and files from an old Windows PC to a new one.
 
-This repository only hosts **installers for testing**. Download the latest build from the
-[**Releases page**](https://github.com/IC-TechDev/syncro-releases/releases/latest).
+This repository only hosts **installers for testing**. Download the newest build (the top one) from the
+[**Releases page**](https://github.com/IC-TechDev/syncro-releases/releases).
 
 ## Which installer do I need?
 
