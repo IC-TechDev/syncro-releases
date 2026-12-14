@@ -7,13 +7,37 @@ This repository only hosts **installers for testing**. Download the newest build
 
 ## Which installer do I need?
 
-| Installer | Install it on | Needed? |
-|---|---|---|
-| `Syncro_<version>.msi` | **Both** PCs: the old one (source) and the new one (destination) | Yes |
-| `SyncroPolicyManager_<version>.msi` | One administrator's machine, to define which apps are migrated, excluded or allowed | Optional (IT admins) |
-| `SyncroPolicyServer_<version>.msi` | A server that distributes the policy to PCs | Optional (IT admins) |
-
 If you're just testing a PC-to-PC migration, you only need **Syncro**.
+
+### Syncro — `Syncro_<version>.msi`
+**Install on:** both PCs, the old one (source) and the new one (destination). **Required.**
+
+The migration app itself. It connects the two PCs, lets you choose what to bring over
+(user files, settings and installed programs), transfers everything, then checks each program
+on the new PC and gives you a report of what moved, what was skipped and why.
+It installs the Syncro app plus a background engine service that does the actual work.
+
+### Syncro Policy Manager — `SyncroPolicyManager_<version>.msi`
+**Install on:** one IT administrator's PC. **Optional.**
+
+A tool for IT admins to decide how Syncro treats programs across the organisation. It lists the
+programs installed on the PC it runs on and shows what Syncro would do with each (move it,
+exclude it, protect it). From that list the admin can exclude programs, allow them, or create app
+profiles, then save the result as a signed policy and publish it to the Policy Server.
+
+### Syncro Policy Server — `SyncroPolicyServer_<version>.msi`
+**Install on:** a server reachable by the PCs you migrate. **Optional.**
+
+Stores the policy published from Policy Manager and hands it out to every PC running Syncro.
+Each PC's Syncro engine automatically downloads the latest policy, so all migrations follow the
+same rules without anyone configuring PCs one by one. If the server can't be reached, a PC keeps
+using the last policy it received.
+
+| Installer | Who needs it | Where it goes |
+|---|---|---|
+| Syncro | Every tester | Old PC **and** new PC |
+| Policy Manager | IT admins testing central policy | Admin's PC |
+| Policy Server | IT admins testing central policy | A server |
 
 ## Install
 
